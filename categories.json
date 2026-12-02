@@ -1,0 +1,202 @@
+{
+  "Mzda": [
+    "Příjem",
+    "Příjem"
+  ],
+  "Cestovní náhrady": [
+    "Příjem",
+    "Příjem"
+  ],
+  "Vrácení zboží": [
+    "Příjem",
+    "Příjem"
+  ],
+  "Ostatní příjem": [
+    "Příjem",
+    "Příjem"
+  ],
+  "Hypotéka": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Energie": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Voda": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Internet a TV": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Nemovitosti": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Ostatní bydlení": [
+    "Bydlení",
+    "Výdaj"
+  ],
+  "Domácnost - společné výdaje": [
+    "Domácnost",
+    "Výdaj"
+  ],
+  "Vybavení domácnosti": [
+    "Domácnost",
+    "Výdaj"
+  ],
+  "Palivo": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Servis a údržba auta": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Pojištění auta": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Dálniční známky": [
+    "Auto",
+    "Výdaj"
+  ],
+  "MHD a jiná doprava": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Pořízení auta": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Ostatní auto": [
+    "Auto",
+    "Výdaj"
+  ],
+  "Potraviny": [
+    "Jídlo",
+    "Výdaj"
+  ],
+  "Restaurace a rozvoz": [
+    "Jídlo",
+    "Výdaj"
+  ],
+  "Kantýna": [
+    "Jídlo",
+    "Výdaj"
+  ],
+  "Zdraví, drogerie a kosmetika": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Oblečení": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Sport a volný čas": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Koníčky": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Socializace": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Dárky": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Osobní nákupy": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Domácí mazlíčci": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Vzdělání": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Dítě": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Hříšky": [
+    "Osobní výdaje",
+    "Výdaj"
+  ],
+  "Předplatná": [
+    "Předplatná a pojištění",
+    "Výdaj"
+  ],
+  "Životní pojištění": [
+    "Předplatná a pojištění",
+    "Výdaj"
+  ],
+  "Pojištění": [
+    "Předplatná a pojištění",
+    "Výdaj"
+  ],
+  "Cestování": [
+    "Cestování",
+    "Výdaj"
+  ],
+  "Hotovost": [
+    "Hotovost",
+    "Výdaj"
+  ],
+  "Interní spoření": [
+    "Spoření a investice",
+    "Spoření"
+  ],
+  "Úroky z spoření": [
+    "Spoření a investice",
+    "Spoření"
+  ],
+  "CSOB investiční fondy": [
+    "Spoření a investice",
+    "Spoření"
+  ],
+  "Externí investice": [
+    "Spoření a investice",
+    "Spoření"
+  ],
+  "Penzijní spoření": [
+    "Spoření a investice",
+    "Spoření"
+  ],
+  "Splátka půjčky": [
+    "Půjčky",
+    "Půjčka"
+  ],
+  "Přijatá půjčka": [
+    "Půjčky",
+    "Půjčka"
+  ],
+  "Poskytnutá půjčka": [
+    "Půjčky",
+    "Půjčka"
+  ],
+  "Ostatní": [
+    "Ostatní",
+    "Výdaj"
+  ],
+  "Daně a poplatky": [
+    "Ostatní",
+    "Výdaj"
+  ],
+  "Interní převod": [
+    "Interní",
+    "Interní převod"
+  ],
+  "Splátka kreditní karty": [
+    "Interní",
+    "Interní převod"
+  ]
+}
